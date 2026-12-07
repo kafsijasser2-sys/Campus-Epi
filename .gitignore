@@ -1,0 +1,23 @@
+# Packet Tracer temp/backup files
+*.pkt.bak
+*.pkt.tmp
+~$*
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor junk
+*.swp
+*~
+
+# Anything that looks like a leftover secret dump
+*secret*.txt
+*password*.txt
+*.pem
+*.key
+
+# Local scratch / unexported captures
+_scratch/
+_raw_captures/
